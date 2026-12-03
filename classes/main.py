@@ -1,10 +1,11 @@
-"""Runs the library management system"""
+"""For running program"""
 
-from classes import Book, Member, Loan, Library 
+from classes import Book, Member, Loan, Library
+from utils import display_menu, get_user_choice 
 
 
 def main():
-    print("WELCOME TO OUR LIBRARY!")
+    print("This is the main function")
     
 
     book_one = Book("Harry Potter and the Philosopher's Stone",
@@ -31,15 +32,9 @@ def main():
 
 
     while True:
-        print("\n1. View all books")
-        print("2. Search for a book")
-        print("3. Borrow a book")
-        print("4. Return a book")
-        print("5. Add copies of a book")
-        print("6. Add a new book")
-        print("7. Exit")
 
-        choice = input("Enter your choice: ")
+        display_menu()
+        choice = get_user_choice()
 
         if choice == "1":
             print("\nList of all available books and copies in the library: ")
