@@ -1,4 +1,4 @@
-"""For running program"""
+"""For running the program"""
 
 from classes import Book, Member, Loan, Library
 from utils import display_menu, get_user_choice 
@@ -34,7 +34,8 @@ def main():
     while True:
 
         display_menu()
-        choice = get_user_choice()
+        choice = get_user_choice(
+        )
 
         if choice == "1":
             print("\nList of all available books and copies in the library: ")

@@ -200,7 +200,7 @@ class Library:
         member: A list of the registered members in our library, 
         loan: A list of all loan records
     Methods: __init__, add_book, register_member, 
-        find_book, find_member, add_loan, return_book"""      
+        find_book, find_member, add_loan, return_book, save_books, read_books"""      
     
     def __init__(self):
         self.books = []
