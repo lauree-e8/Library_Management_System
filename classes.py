@@ -64,9 +64,9 @@ class Book:
 
         self.quantity += number_of_copies
         self.copies_owned += number_of_copies 
-        return (f"You have successfully added {number_of_copies}"
+        return (f"You have successfully added {number_of_copies} "
                 f"copies of {self.title}.\n"
-                    f"There are now {self.copies_owned} copies owned"
+                    f"There are now {self.copies_owned} copies owned "
                     "by the library")
 
 

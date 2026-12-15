@@ -55,7 +55,7 @@ def main():
                  print(book.availability())
 
             else:
-                 print(f"Sorry, {search_choice} is not available"
+                 print(f"Sorry, {search_choice} is not available "
                        "in our library")
 
         elif choice == "3":
@@ -135,6 +135,17 @@ def main():
             print("\nAdd a new book")
 
             title = input("Enter the title of the book you wish to add: ")
+
+            book_exists = False
+            for book in my_library.books:
+                if book.title.lower() == title.lower():
+                    book_exists = True
+                    break
+
+            if book_exists:
+                    print(f"{title} already exists in the library")
+                    continue
+
             author = input("Enter the first and last name of the author: ")
 
             try:

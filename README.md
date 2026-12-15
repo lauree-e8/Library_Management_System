@@ -4,7 +4,7 @@
 
 Names: Laure Arakoze
 Student Number: GH1060129
-Course: B100B Python Programming
+Course: B100 Python Programming
 
 ### **Project description**
 
